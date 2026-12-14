@@ -1,7 +1,7 @@
 # 🛡️ envguard
 
 [![Run Tests](https://github.com/Spariacz/envguard/actions/workflows/tests.yml/badge.svg)](https://github.com/Spariacz/envguard/actions/workflows/tests.yml)
-![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)
+![Python 3.10+](https://img.shields.io/badge/python-3.8+-blue.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 
 **Zero-dependency CLI tool to validate `.env` files against `.env.example` and catch leaked secrets before commit.**
