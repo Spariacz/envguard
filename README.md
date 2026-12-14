@@ -20,10 +20,10 @@
 
 ## 📦 Installation
 
-Install directly from GitHub:
+Install from PyPI:
 
 ```bash
-pip install git+https://github.com/Spariacz/envguard.git
+pip install spariacz-envguard
 ```
 
 ---
@@ -59,7 +59,7 @@ Add `envguard` to your CI pipeline to prevent secret leaks in Pull Requests:
 ```yaml
 - name: Check .env.example for leaked secrets
   run: |
-    pip install git+https://github.com/Spariacz/envguard.git
+    pip install spariacz-envguard
     envguard --scan-example
 ```
 
