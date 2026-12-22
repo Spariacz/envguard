@@ -1,7 +1,7 @@
 # 🛡️ envguard
 
 [![Run Tests](https://github.com/Spariacz/envguard/actions/workflows/tests.yml/badge.svg)](https://github.com/Spariacz/envguard/actions/workflows/tests.yml)
-![Python 3.10+](https://img.shields.io/badge/python-3.8+-blue.svg)
+![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 
 **Zero-dependency CLI tool to validate `.env` files against `.env.example` and catch leaked secrets before commit.**
@@ -51,6 +51,18 @@ envguard --scan-example
 ```
 
 ---
+
+### Validation rules in 0.1.2
+
+Both modes return 1 for unreadable files, duplicate names or malformed assignments.
+Use UTF-8 (optional BOM), one assignment per line and optional `export`.
+Names start with an ASCII letter or underscore and can also contain digits, dots and hyphens.
+Use whitespace before inline comments in unquoted values. Quoted values can span lines.
+Escapes are preserved and variables are not expanded. Empty values in the template are allowed.
+
+`--scan-example` checks the example only, including comments and repeated lines.
+It reports line numbers without printing values. Pattern matching can miss secrets
+or flag placeholders. A clean scan does not guarantee a file is safe to publish.
 
 ## ⚙️ GitHub Actions Integration
 
